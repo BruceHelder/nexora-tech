@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora Tech | Shop Smarter. Live Better.</title>
+
+    <!-- Font Awesome icon library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Fonts: Poppins and Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER SECTION ================= -->
+    
+    <header class="top-header">
+      
+    <div class="logo">
+         <img src="images/logo.png" alt="Nexora Tech Logo">
+    </div>
+
+   <!-- Product search -->
+<div class="search-container">
+    <label for="searchInput" class="visually-hidden">
+        Search products
+    </label>
+
+          <input
+             type="text"
+             placeholder="Search products..."
+             id="searchInput"
+    >
+
+           <button id="searchButton">Search</button>
+        </div>
+
+        <!-- Notifications and customer profile -->
+        <div class="header-actions">
+
+            <button class="notification-button" aria-label="View notifications">
+                <i class="fa-solid fa-bell"></i>
+            </button>
+
+            <div class="user-profile">
+                <div class="user-avatar">B</div>
+
+                <div class="user-info">
+                    <h3>Bruce</h3>
+                    <p>Customer</p>
+                </div>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= DASHBOARD LAYOUT ================= -->
+    <!-- Holds the sidebar and the main dashboard content -->
+
+    <div class="dashboard-layout">
+
+
+        <!-- ================= SIDEBAR SECTION ================= -->
+        <!-- Navigation links for the dashboard -->
+
+        <aside class="sidebar">
+
+            <nav class="sidebar-navigation">
+
+                <!-- Home navigation link -->
+                <a href="index.html" class="nav-link active">
+                  <i class="fa-solid fa-house"></i>
+                  Home
+                </a>
+
+                <a href="#productsSection" class="nav-link">
+                    <i class="fa-solid fa-box"></i>
+                    Products
+                </a>
+
+                <a href="#cartSection" class="nav-link">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    Cart
+                </a>
+
+                <a href="#" class="nav-link">
+                    <i class="fa-solid fa-list"></i>
+                    Orders
+                </a>
+
+                <a href="#" class="nav-link">
+                    <i class="fa-solid fa-user"></i>
+                    Profile
+                </a>
+
+                <a href="#" class="nav-link logout-link">
+                    <i class="fa-solid fa-sign-out-alt"></i>
+                    Logout
+                </a>
+
+            </nav>
+
+
+<!-- ================= SIDEBAR PROMOTION ================= -->
+<!-- Promotional card displayed below the navigation -->
+
+<div class="sidebar-promo">
+
+    <!-- Delivery icon -->
+    <div class="promo-icon">
+        <i class="fa-solid fa-truck"></i>
+    </div>
+
+    <!-- Promotional message -->
+    <h3>Free Delivery!</h3>
+
+    <p>Enjoy free delivery on all orders over $50.</p>
+
+    <!-- Promotional action -->
+    <a href="products.html" class="promo-button">Shop Now</a>
+
+</div>
+
+
+</aside>
+
+ <!-- ================= MAIN CONTENT SECTION ================= -->
+
+        <main class="main-content">
+
+<div class="dashboard-content-grid">
+
+    <!-- LEFT COLUMN: HERO AND PRODUCTS -->
+    <div class="dashboard-main-column">
+
+<!-- =================== HERO SECTION ========================= -->
+
+<section class="hero-section">
+
+    <!-- Left side: promotional message -->
+    <div class="hero-text">
+        <span class="hero-label">NEW COLLECTION</span>
+
+        <h2>Upgrade Your Tech Life</h2>
+
+        <p>
+            Discover the latest gadgets.
+            Great technology, better prices.
+        </p>
+
+        <button class="shop-now-button" id="heroShopNow">Shop Now</button>
+    </div>
+
+    <!-- Right side: featured product images -->
+    <div class="hero-images">
+        <img src="images/Laptop.png" alt="Premium laptop">
+        <img src="images/Smartphone.png" alt="Smartphone Pro">
+        <img src="images/Smartwatch.png" alt="Smartwatch">
+    </div>
+
+</section>
+
+<!-- ================= DASHBOARD STATISTICS ================= -->
+
+<section class="statistics-section">
+
+    <!-- Statistics section heading -->
+    <div class="section-heading">
+        <div>
+            <h2>Dashboard Overview</h2>
+            <p>Track your store performance</p>
+        </div>
+    </div>
+
+    <!-- Statistics cards container -->
+<div class="statistics-grid">
+
+    <!-- Total Orders Card -->
+    <div class="stat-card">
+
+        <!-- Total Orders icon -->
+        <div class="stat-icon orders-icon">
+              <i class="fa-solid fa-shopping-bag"></i>
+        </div>
+
+        <div class="stat-info">
+            <p>Total Orders</p>
+            <h3 id="totalOrders">0</h3>
+        </div>
+
+    </div>
+
+    <!-- Total Revenue Card -->
+<div class="stat-card">
+
+    <div class="stat-icon revenue-icon">
+        <i class="fa-solid fa-dollar-sign"></i>
+    </div>
+
+    <div class="stat-info">
+        <p>Total Revenue</p>
+        <h3 id="totalRevenue">$0</h3>
+    </div>
+
+</div>
+
+
+<!-- Total Products Card -->
+<div class="stat-card">
+
+    <div class="stat-icon products-icon">
+        <i class="fa-solid fa-box"></i>
+    </div>
+
+    <div class="stat-info">
+        <p>Total Products</p>
+        <h3 id="totalProducts">0</h3>
+    </div>
+
+</div>
+
+
+<!-- Total Customers Card -->
+<div class="stat-card">
+
+    <div class="stat-icon customers-icon">
+        <i class="fa-solid fa-users"></i>
+    </div>
+
+    <div class="stat-info">
+        <p>Total Customers</p>
+        <h3 id="totalCustomers">0</h3>
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+    <!-- ================= PRODUCTS SECTION ================= -->
+    <section class="products-section">
+
+        <!-- Products section heading -->
+        <div class="section-heading" id="productsSection">
+            <div>
+                <h2>Featured Products</h2>
+                <p>Explore our latest technology</p>
+            </div>
+
+            <a href="products.html" class="view-all-link">View All</a>
+        </div>
+
+        <!-- Product cards -->
+        <div class="products-grid">
+
+            <!-- Wireless headphones -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    <img src="images/Headphone3.png" alt="Wireless Headphones">
+                </div>
+
+                <div class="product-info">
+                    <h3>Wireless Headphones</h3>
+                    <p>Premium sound and comfort</p>
+
+                    <div class="product-rating">★★★★★</div>
+
+                    <div class="product-bottom">
+                        <span class="product-price">$89.99</span>
+                   <button class="add-cart-button"
+                           data-name="Wireless Headphones"
+                           data-price="89.99" 
+                           >
+                       <i class="fa-solid fa-cart-shopping"></i>
+                        Add to Cart
+                   </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Smartphone -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/Smartphone.png" alt="Smartphone Pro">
+                </div>
+                <div class="product-info">
+                    <h3>Smartphone Pro</h3>
+                    <p>Powerful performance</p>
+                    <div class="product-rating">★★★★★</div>
+                    <div class="product-bottom">
+                        <span class="product-price">$799.99</span>
+                        <button class="add-cart-button"
+                                data-name="Smartphone Pro"
+                                data-price="799.99" 
+                                >
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Premium laptop -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/Laptop.png" alt="Premium Laptop">
+                </div>
+                <div class="product-info">
+                    <h3>Premium Laptop</h3>
+                    <p>Power for work and creativity</p>
+                    <div class="product-rating">★★★★★</div>
+                    <div class="product-bottom">
+                        <span class="product-price">$1,299.99</span>
+                        <button class="add-cart-button"
+                                data-name="Premium Laptop"
+                                data-price="1299.99" 
+                                >
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Smartwatch -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/Smartwatch.png" alt="Smart Watch">
+                </div>
+                <div class="product-info">
+                    <h3>Smart Watch</h3>
+                    <p>Stay connected and active</p>
+                    <div class="product-rating">★★★★★</div>
+                    <div class="product-bottom">
+                        <span class="product-price">$149.99</span>
+                        <button class="add-cart-button"
+                                data-name="Smart Watch"
+                                data-price="149.99" 
+                                >
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    </div>
+    
+    <!-- ============ RIGHT COLUMN: CART AND ORDERS ============= -->
+    <div class="dashboard-side-column">
+    
+    <aside class="cart-panel" id="cartSection">
+
+        <!-- Cart heading -->
+        
+    <div class="cart-heading">
+
+         <!-- Cart icon and title -->
+    <h2>
+        <i class="fa-solid fa-cart-shopping"></i>
+        My Cart
+    </h2>
+
+       <!-- Number of items -->
+          <span class="cart-count">0</span>
+
+    </div>
+
+<!-- Products will be added here dynamically using JavaScript -->
+        <div class="cart-items" id="cartItems">
+
+        </div>
+
+        <!-- Cart price summary -->
+        <div class="cart-summary">
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">$0.00</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Shipping</span>
+                <span>$10.00</span>
+            </div>
+
+            <div class="summary-row cart-total">
+                <strong>Total</strong>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+
+            <a href="checkout.html" class="checkout-button">
+                   Proceed to Checkout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+<!-- ================= RECENT ORDERS ================= -->
+<section class="recent-orders-panel">
+
+    <!-- Recent orders heading -->
+    <div class="orders-heading">
+
+        <h2>
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            Recent Orders
+        </h2>
+
+        <a href="orders.html">View All</a>
+
+    </div>
+
+    <!-- Orders will be displayed dynamically using JavaScript -->
+    <div id="recentOrdersContainer">
+
+    </div>
+
+</section>
+
+<!-- ================= ORDER DETAILS MODAL ================= -->
+<div class="order-details-modal" id="orderDetailsModal">
+
+    <div class="order-details-content">
+
+        <!-- Modal heading -->
+        <div class="order-details-heading">
+            <h2>Order Details</h2>
+
+            <button type="button" id="closeOrderDetails">
+                &times;
+            </button>
+        </div>
+
+        <!-- Order information will be displayed here -->
+        <div id="orderDetailsBody">
+
+            <!-- Order Status Management -->
+<div class="order-status-management">
+
+    <h3>Update Order Status</h3>
+
+    <select id="orderStatusSelect">
+        <option value="Pending">Pending</option>
+        <option value="Processing">Processing</option>
+        <option value="Shipped">Shipped</option>
+        <option value="Delivered">Delivered</option>
+    </select>
+
+</div>
+        </div>
+
+    </div>
+
+</div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= STORE BENEFITS SECTION ================= -->
+<!-- Highlights the benefits of shopping with ShopCart -->
+
+<section class="store-benefits">
+
+    <!-- Secure payments -->
+    <div class="benefit-item">
+        
+         <div class="benefit-icon">
+            <i class="fa-solid fa-shield-halved"></i>
+         </div>
+
+        <div class="benefit-info">
+            <h3>Secure Payments</h3>
+            <p>Your information is safe</p>
+        </div>
+
+    </div>
+
+    <!-- Customer support -->
+    <div class="benefit-item">
+
+        <div class="benefit-icon">
+            <i class="fa-solid fa-headset"></i>
+        </div>
+
+        <div class="benefit-info">
+            <h3>24/7 Support</h3>
+            <p>We're here to help</p>
+        </div>
+
+    </div>
+
+    <!-- Easy returns -->
+    <div class="benefit-item">
+
+        <div class="benefit-icon">
+            <i class="fa-solid fa-rotate-left"></i>
+        </div>
+
+        <div class="benefit-info">
+            <h3>Easy Returns</h3>
+            <p>Hassle-free returns</p>
+        </div>
+
+    </div>
+
+    <!-- Trusted store -->
+    <div class="benefit-item">
+
+        <div class="benefit-icon">
+            <i class="fa-solid fa-crown"></i>
+        </div>
+
+        <div class="benefit-info">
+            <h3>Trusted Store</h3>
+            <p>Shop with confidence</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- End of store benefits section -->
+
+</main>
+ <!--  ============== End of main content ================= -->
+
+</div>
+<!-- ===================  End of dashboard layout ================== -->
+
+
+    <!-- ================= JAVASCRIPT FILE ================= -->
+    <!-- Connects the page to our JavaScript functionality -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

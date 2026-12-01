@@ -1,0 +1,2581 @@
+
+/* =====================================================
+   GLOBAL STYLES
+   Applies basic styling to the entire webpage.
+===================================================== */
+
+/* Smooth scrolling for navigation links */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main website typography */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f5f7fb;
+}
+
+/* Headings use Poppins for a stronger visual identity */
+h1, h2, h3, h4 {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main page title */
+h1 {
+    font-weight: 700;
+}
+
+/* Section headings */
+h2 {
+    font-weight: 600;
+}
+
+/* Product names and smaller headings */
+h3, h4 {
+    font-weight: 600;
+}
+
+/* General paragraph typography */
+p {
+    line-height: 1.6;
+}
+
+/* Hides elements visually while keeping them accessible to screen readers */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* =====================================================
+   HEADER STYLES
+   Controls the logo, search bar, notifications
+   and customer profile at the top of the page.
+===================================================== */
+
+.top-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    background-color: white;
+}
+
+/* Nexora Tech header logo */
+.logo img {
+    width: 150px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* Search bar and search button */
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-container input {
+    width: 350px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.search-container button {
+    padding: 12px 18px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Notification and profile container */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Notification button */
+.notification-button {
+    border: none;
+    background: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Customer profile */
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Circular customer avatar */
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #2563eb;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* Customer name and account type */
+.user-info h3 {
+    font-size: 14px;
+}
+
+.user-info p {
+    font-size: 12px;
+    color: #777;
+}
+
+
+/* =====================================================
+   DASHBOARD LAYOUT
+   Positions the sidebar and main content side by side.
+===================================================== */
+
+.dashboard-layout {
+    display: flex;
+    gap: 25px;
+    padding: 25px 30px;
+}
+
+/* Main content occupies the remaining available space */
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* =====================================================
+   SIDEBAR STYLES
+   Controls the dashboard navigation menu.
+===================================================== */
+
+.sidebar {
+    width: 240px;
+    min-height: calc(100vh - 80px);
+    background-color: #172554;
+    padding: 25px 15px;
+    border-radius: 12px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Sidebar navigation icons */
+.nav-link i {
+    color: white;
+    font-size: 16px;
+    width: 22px;
+}
+.fa-bell {
+    color: #2563eb;
+}
+
+/* Arranges navigation links vertically */
+.sidebar-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Individual navigation links */
+.nav-link {
+    display: block;
+    padding: 14px 18px;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+/* Highlights links when the user hovers over them */
+.nav-link:hover {
+    background-color: #2563eb;
+}
+
+/* Highlights the currently selected navigation link */
+.nav-link.active {
+    background-color: #2563eb;
+}
+
+/* Adds extra spacing before the logout link */
+.logout-link {
+    margin-top: 30px;
+}
+
+
+/* =====================================================
+   SIDEBAR PROMOTION
+   Highlights the free shipping offer.
+===================================================== */
+
+/* Promotional card */
+.sidebar-promo {
+    margin-top: auto;
+    transform: translateY(-30px);
+    padding: 20px 15px;
+    background-color: #1e3a70;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+}
+
+/* Delivery icon */
+.promo-icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+/* Promotion heading */
+.sidebar-promo h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+/* Promotion description */
+.sidebar-promo p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #bfdbfe;
+    margin-bottom: 15px;
+}
+
+/* Shop now link */
+.promo-button {
+    display: inline-block;
+    padding: 9px 18px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 7px;
+    transition: background-color 0.3s ease;
+}
+
+.promo-button:hover {
+    background-color: #3b82f6;
+}
+
+
+/* ===================== HERO SECTION ===================== */
+
+/* Main promotional banner */
+.hero-section {
+    min-height: 320px;
+    background: linear-gradient(135deg, #172554, #2563eb);
+    border-radius: 16px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    color: white;
+    overflow: hidden;
+}
+
+/* Promotional text area */
+.hero-text {
+    flex: 1;
+    max-width: 480px;
+}
+
+/* Small label above the main heading */
+.hero-label {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #bfdbfe;
+    margin-bottom: 15px;
+}
+
+/* Main hero heading */
+.hero-text h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+/* Hero description */
+.hero-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Shop button */
+.shop-now-button {
+    background-color: white;
+    color: #2563eb;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Product images container */
+.hero-images {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+}
+
+/* Individual hero product images */
+.hero-images img {
+    width: 48%;
+    max-width: 240px;
+    height: 200px;
+    object-fit: contain;
+}
+
+/* Bring the smartphone directly against the laptop */
+.hero-images img + img {
+    margin-left: -70px;
+}
+
+/* =========================================
+   DASHBOARD STATISTICS SECTION
+========================================= */
+
+.statistics-section {
+    margin-bottom: 30px;
+}
+
+/* Statistics cards layout */
+.statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Individual statistics card */
+.stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+}
+
+/* Statistics icons */
+.stat-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+/* Total Orders icon */
+.orders-icon {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
+/* Total Revenue icon */
+.revenue-icon {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+/* Total Products icon */
+.products-icon {
+    background-color: #f3e8ff;
+    color: #9333ea;
+}
+
+/* Total Customers icon */
+.customers-icon {
+    background-color: #ffedd5;
+    color: #ea580c;
+}
+
+/* Statistics labels */
+.stat-info p {
+    margin: 0 0 6px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Statistics numbers */
+.stat-info h3 {
+    margin: 0;
+    color: #1e293b;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   PRODUCTS SECTION
+   Displays the featured products in a clean grid.
+===================================================== */
+
+/* Consistent typography for all store buttons */
+.shop-now-button,
+.add-cart-button,
+.checkout-button,
+.promo-button {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+/* Main products section */
+.products-section {
+    margin-top: 0px;
+}
+
+/* Products heading and View All link */
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 24px;
+    color: #172554;
+    margin-bottom: 6px;
+}
+
+.section-heading p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* View All link */
+.view-all-link {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Grid containing the four product cards */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+/* Individual product card */
+.product-card {
+    background-color: white;
+    border-radius: 14px;
+    padding: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Small hover animation */
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09);
+}
+
+/* Product image area */
+.product-image {
+    height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f5f7fb;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Product image itself */
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 10px;
+}
+
+/* Product information */
+.product-info h3 {
+    font-size: 15px;
+    color: #172554;
+    margin-bottom: 7px;
+}
+
+.product-info p {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+/* Product rating */
+.product-rating {
+    color: #f59e0b;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Price and button row */
+.product-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+}
+
+/* Add to Cart button */
+.add-cart-button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 11px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+.add-cart-button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Product price */
+.product-price {
+    color: #2563eb;
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+}
+
+
+
+/* =====================================================
+   DASHBOARD CONTENT GRID
+   Places products and cart panel side by side.
+===================================================== */
+
+.dashboard-content-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 25px;
+    align-items: start;
+}
+
+
+/* =====================================================
+   SHOPPING CART PANEL
+   Styles the cart displayed beside the products.
+===================================================== */
+
+.cart-panel {
+    background-color: white;
+    padding: 20px;
+    border-radius: 14px;
+    max-height: 450px;
+    overflow-y: auto;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    margin-top: 0px;
+}
+
+/* Cart heading */
+.cart-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.cart-heading h2 {
+    font-size: 20px;
+    color: #172554;
+}
+
+/* Shopping cart heading icon */
+.cart-heading h2 i {
+    color: #2563eb;
+    font-size: 18px;
+    margin-right: 8px;
+}
+
+.cart-count {
+    font-size: 12px;
+    color: #2563eb;
+    background-color: #eff6ff;
+    padding: 6px 10px;
+    border-radius: 20px;
+}
+
+/* Individual cart item */
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Cart product image */
+.cart-item-image {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+    background-color: #f5f7fb;
+    border-radius: 8px;
+}
+
+.cart-item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 5px;
+}
+
+/* Cart product details */
+.cart-item-info h3 {
+    font-size: 13px;
+    color: #172554;
+    margin-bottom: 5px;
+}
+
+.cart-item-info p {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.cart-item-info strong {
+    font-size: 13px;
+    color: #2563eb;
+}
+
+/* Cart summary */
+.cart-summary {
+    margin-top: 20px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: #777;
+}
+
+/* Final cart total */
+.cart-total {
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+    font-size: 16px;
+    color: #172554;
+}
+
+/* Remove one quantity from the cart */
+.remove-cart-button {
+    width: 38px;
+    height: 28px;
+
+   margin-top: 7px;
+
+    border: 1px solid #dbe3ef;
+    border-radius: 6px;
+
+    background-color: #ffffff;
+    color: #2563eb;
+
+    font-size: 20px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.remove-cart-button:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+
+/* Checkout navigation link */
+a.checkout-button,
+a.checkout-button:visited {
+    display: flex;
+    width: 100%;
+    min-height: 44px;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 13px;
+    box-sizing: border-box;
+
+    background-color: #2563eb;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 8px;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+/* Hover effect */
+a.checkout-button:hover {
+    background-color: #1d4ed8;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+
+
+/* =====================================================
+   NEW DASHBOARD GRID
+   Creates the main content and right sidebar columns.
+===================================================== */
+
+/* Left column: hero and products */
+.dashboard-main-column {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-width: 0;
+}
+
+/* Right column: cart and recent orders */
+.dashboard-side-column {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+}
+
+/* =====================================================
+   RECENT ORDERS PANEL
+   Displays the customer's latest orders.
+===================================================== */
+
+.recent-orders-panel {
+    background-color: white;
+    padding: 16px;
+    border-radius: 14px;
+    max-height: 450px;
+    overflow-y: auto;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Orders heading */
+.orders-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.orders-heading h2 {
+    font-size: 17px;
+    color: #172554;
+}
+
+/* View All orders link */
+.orders-heading a {
+    color: #2563eb;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.orders-heading a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+/* Recent orders heading icon */
+.orders-heading h2 i {
+    color: #2563eb;
+    font-size: 15px;
+    margin-right: 6px;
+}
+
+/* Individual order */
+.recent-order {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.recent-order:last-child {
+    border-bottom: none;
+}
+
+/* Order product image */
+.recent-order-image {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background-color: #f5f7fb;
+    border-radius: 8px;
+}
+
+.recent-order-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 4px;
+}
+
+/* Order information */
+.recent-order-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.recent-order-info h3 {
+    font-size: 11px;
+    color: #172554;
+    margin-bottom: 4px;
+}
+
+.recent-order-info p {
+    font-size: 10px;
+    color: #777;
+    margin-top: 4px;
+}
+
+/* Order prices */
+.recent-order > strong {
+    font-size: 11px;
+    color: #172554;
+    white-space: nowrap;
+}
+
+/* Order status badges */
+.order-status {
+    display: inline-block;
+    font-size: 9px;
+    font-weight: bold;
+    padding: 3px 6px;
+    border-radius: 4px;
+}
+
+.delivered {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.processing {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+
+/* =====================================================
+   STORE BENEFITS SECTION
+    Displays four reasons to shop with Nexora Tech.
+===================================================== */
+
+.store-benefits {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background-color: #eff6ff;
+    border-radius: 14px;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+/* Store benefit icons */
+.benefit-icon i {
+    color: #2563eb;
+    font-size: 28px;
+}
+
+/* Individual benefit */
+.benefit-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 10px;
+    border-right: 1px solid #dbeafe;
+}
+
+/* Remove the border from the last benefit */
+.benefit-item:last-child {
+    border-right: none;
+}
+
+/* Benefit icon */
+.benefit-icon {
+    font-size: 28px;
+}
+
+/* Store benefit headings */
+.benefit-info h3 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #172554;
+    margin-bottom: 5px;
+}
+
+/* Store benefit descriptions */
+.benefit-info p {
+    font-size: 12px;
+    font-weight: 400;
+    color: #64748b;
+}
+
+
+
+
+
+
+/* =====================================================
+   RESPONSIVE DESIGN
+   Adapts the dashboard to different screen sizes.
+===================================================== */
+
+
+/* ================= TABLETS AND SMALL LAPTOPS ================= */
+
+@media (max-width: 1000px) {
+
+    /* Reduce header spacing */
+    .top-header {
+        padding: 18px 22px;
+    }
+
+    /* Make search bar narrower */
+    .search-container input {
+        width: 220px;
+    }
+
+    /* Reduce sidebar width */
+    .sidebar {
+        width: 210px;
+    }
+
+    /* Adjust dashboard spacing */
+    .dashboard-layout {
+        gap: 18px;
+        padding: 20px;
+    }
+
+    /* Adjust the right dashboard column */
+    .dashboard-content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Display two product cards per row */
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Adjust hero heading */
+    .hero-text h2 {
+        font-size: 30px;
+    }
+
+    /* Adjust hero images */
+    .hero-images img {
+        max-width: 200px;
+    }
+
+            /* Products page tablet adjustments */
+    .products-intro h1 {
+    font-size: 30px;
+    }
+
+    .products-intro p {
+    font-size: 15px;
+    max-width: 600px;
+    margin: 10px auto 0;
+}
+
+   /* Product category buttons on tablets */
+    .product-categories {
+     gap: 10px;
+}
+
+    .category-button {
+    padding: 9px 15px;
+    font-size: 13px;
+}
+
+}
+
+
+/* ================= TABLETS AND MOBILE ================= */
+
+@media (max-width: 760px) {
+
+    /* Allow header elements to wrap */
+    .top-header {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    /* Responsive logo for tablets and smaller screens */
+    .logo img {
+    width: 125px;
+    }
+
+    /* Give search bar its own row */
+    .search-container {
+        order: 3;
+        flex: 1 1 100%;
+    }
+
+    .search-container input {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Move sidebar above main content */
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    /* Sidebar takes full width */
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 15px;
+    }
+
+    /* Arrange navigation links horizontally */
+    .sidebar-navigation {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .nav-link {
+        flex: 1 1 110px;
+        text-align: center;
+        padding: 12px 8px;
+    }
+
+    /* Remove extra logout spacing */
+    .logout-link {
+        margin-top: 0;
+    }
+
+    /* Stack dashboard columns */
+    .dashboard-content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Stack hero content */
+    .hero-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    .hero-images {
+        width: 100%;
+    }
+
+    .hero-images img {
+        height: 180px;
+    }
+
+    /* Two benefits per row on tablets */
+
+    .store-benefits {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .benefit-item:nth-child(2) {
+        border-right: none;
+    }
+
+    /* Keep promotion compact on mobile */
+.sidebar-promo {
+    margin-top: 20px;
+    max-width: 300px;
+    align-self: center;
+    width: 100%;
+}
+
+/* Products page mobile adjustments */
+.products-intro h1 {
+    font-size: 25px;
+}
+
+.products-intro p {
+    font-size: 14px;
+    padding: 0 10px;
+}
+
+.product-categories {
+    gap: 8px;
+    padding: 0 5px;
+}
+
+.category-button {
+    padding: 9px 12px;
+    font-size: 12px;
+}
+
+}
+
+
+/* ================= SMALL MOBILE SCREENS ================= */
+
+@media (max-width: 480px) {
+
+    /* Reduce header padding */
+    .top-header {
+        padding: 15px;
+    }
+
+    /* Responsive logo for mobile phones */
+    .logo img {
+    width: 105px;
+    }
+
+    /* Reduce dashboard spacing */
+    .dashboard-layout {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    /* Compact navigation links */
+    .nav-link {
+        flex: 1 1 90px;
+        font-size: 13px;
+        padding: 11px 5px;
+    }
+
+    /* Adjust hero banner */
+    .hero-section {
+        padding: 22px;
+        min-height: auto;
+    }
+
+    .hero-text h2 {
+        font-size: 27px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+    }
+
+    /* Reduce hero image dimensions */
+    .hero-images img {
+        height: 145px;
+    }
+
+    /* Keep hero images close together */
+    .hero-images img + img {
+        margin-left: -45px;
+    }
+
+    /* One product per row */
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 190px;
+    }
+
+    /* One benefit per row on very small screens */
+    .store-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .benefit-item {
+        border-right: none;
+        border-bottom: 1px solid #dbeafe;
+    }
+
+    .benefit-item:last-child {
+        border-bottom: none;
+    }
+}
+
+
+
+
+/* =====================================================
+   NEXORA TECH - CHECKOUT PAGE
+===================================================== */
+
+/* ===================== CHECKOUT BODY ===================== */
+
+body {
+    background-color: #f5f7fb;
+}
+
+
+/* ===================== CHECKOUT HEADER ===================== */
+
+.checkout-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 25px 6%;
+
+    background-color: #ffffff;
+
+    border-bottom: 1px solid #e8edf5;
+}
+
+
+/* Checkout Logo */
+.checkout-logo h1 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #2563eb;
+}
+
+.checkout-logo img {
+    width: 160px;
+    height: auto;
+    display: block;
+}
+
+
+/* Checkout Title */
+.checkout-title {
+    text-align: center;
+}
+
+.checkout-title h2 {
+    font-size: 22px;
+    color: #1e293b;
+}
+
+.checkout-title p {
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 5px;
+}
+
+
+/* Back to Store Link */
+.back-to-store {
+    text-decoration: none;
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.back-to-store:hover {
+    color: #1d4ed8;
+}
+
+
+/* ===================== CHECKOUT MAIN LAYOUT ===================== */
+
+.checkout-container {
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr;
+
+    gap: 30px;
+
+    max-width: 1200px;
+
+    margin: 50px auto;
+
+    padding: 0 25px;
+}
+
+
+/* ===================== CHECKOUT SECTIONS ===================== */
+
+.checkout-details,
+.checkout-summary {
+    background-color: #ffffff;
+
+    padding: 30px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+
+/* Section Headings */
+.checkout-details h2,
+.checkout-summary h2 {
+    font-size: 21px;
+
+    color: #1e293b;
+
+    margin-bottom: 25px;
+}
+
+/* ===================== CHECKOUT FORM ===================== */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 22px;
+}
+
+
+/* Form Labels */
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #334155;
+
+    margin-bottom: 9px;
+}
+
+
+/* Input Fields and Textarea */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border: 1px solid #dbe3ef;
+
+    border-radius: 9px;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+
+    color: #1e293b;
+
+    background-color: #ffffff;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+/* Input Focus Effect */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #2563eb;
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+
+/* Textarea Behaviour */
+.form-group textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+/* ===================== PAYMENT SECTION ===================== */
+
+.payment-section {
+    margin-top: 35px;
+}
+
+
+/* Payment Options */
+.payment-option {
+    padding: 16px;
+
+    border: 1px solid #dbe3ef;
+
+    border-radius: 10px;
+
+    margin-bottom: 12px;
+
+    transition: 0.3s;
+}
+
+
+/* Payment Option Hover */
+.payment-option:hover {
+    border-color: #2563eb;
+
+    background-color: #f8faff;
+}
+
+
+/* Payment Labels */
+.payment-option label {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    color: #334155;
+
+    cursor: pointer;
+}
+
+
+/* Radio Buttons */
+.payment-option input[type="radio"] {
+    width: 17px;
+    height: 17px;
+
+    accent-color: #2563eb;
+
+    cursor: pointer;
+}
+
+
+/* ===================== PLACE ORDER BUTTON ===================== */
+
+.place-order-button {
+    width: 100%;
+
+    padding: 15px;
+
+    margin-top: 20px;
+
+    background-color: #2563eb;
+
+    color: #ffffff;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+/* Button Hover Effect */
+.place-order-button:hover {
+    background-color: #1d4ed8;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.2);
+}
+
+
+/* Button Click Effect */
+.place-order-button:active {
+    transform: translateY(0);
+}
+
+
+/* ===================== CHECKOUT ORDER SUMMARY ===================== */
+
+.checkout-summary {
+    height: fit-content;
+}
+
+
+/* Individual Product */
+.checkout-item {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #e8edf5;
+}
+
+
+/* Product Image */
+.checkout-product-image {
+    width: 75px;
+    height: 75px;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+
+    background-color: #f5f7fb;
+}
+
+
+/* Product Information */
+.checkout-product-info {
+    flex: 1;
+}
+
+.checkout-product-name {
+    font-size: 14px;
+    color: #1e293b;
+
+    margin-bottom: 6px;
+}
+
+.checkout-product-quantity {
+    font-size: 13px;
+    color: #64748b;
+
+    margin-bottom: 5px;
+}
+
+.checkout-product-price {
+    font-size: 14px;
+    font-weight: 700;
+
+    color: #2563eb;
+}
+
+/* ===================== CHECKOUT PRICE DETAILS ===================== */
+
+.checkout-price-details {
+    margin-top: 25px;
+}
+
+
+/* Individual Summary Rows */
+.summary-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 0;
+
+    font-size: 14px;
+
+    color: #64748b;
+}
+
+
+/* Final Total */
+.total-row {
+    margin-top: 12px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid #e8edf5;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    color: #1e293b;
+}
+
+
+/* Total Price Highlight */
+.total-row span:last-child {
+    color: #2563eb;
+
+    font-size: 20px;
+}
+
+/* ================== ORDER SEARCH ==================== */
+
+/* Orders Search and Filter */
+.orders-search {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+/* Search Input */
+.orders-search input {
+    width: 100%;
+    max-width: 450px;
+    padding: 13px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.orders-search input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Status Filter Dropdown */
+.orders-search select {
+    padding: 13px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background-color: white;
+    color: #334155;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+}
+
+.orders-search select:focus {
+    border-color: #2563eb;
+}
+
+
+
+/* Orders Results Heading */
+.orders-results-heading {
+    margin-bottom: 20px;
+}
+
+.orders-results-heading h2 {
+    display: inline-block;
+    padding: 9px 15px;
+    background-color: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+
+
+
+/* ================ ORDER STUTAS SUMMARY CARDS ========================= */
+.order-summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+/* Individual Summary Card */
+.summary-card {
+    background-color: white;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Card Hover Effect */
+.summary-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Titles */
+.summary-card h3 {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0 0 12px;
+}
+
+/* Card Numbers */
+.summary-card p {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Individual Card Colors */
+.pending-summary p {
+    color: #ca8a04;
+}
+
+.processing-summary p {
+    color: #2563eb;
+}
+
+.shipped-summary p {
+    color: #8b5cf6;
+}
+
+.delivered-summary p {
+    color: #16a34a;
+}
+
+/* Responsive Summary Cards */
+@media (max-width: 900px) {
+    .order-summary-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .order-summary-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* ===================== CHECKOUT RESPONSIVENESS ===================== */
+
+/* Tablets and smaller screens */
+@media (max-width: 900px) {
+
+    .checkout-container {
+        grid-template-columns: 1fr;
+
+        max-width: 700px;
+
+        margin: 35px auto;
+    }
+
+}
+
+
+/* Mobile Phones */
+@media (max-width: 600px) {
+
+    /* Checkout Header */
+    .checkout-header {
+        flex-direction: column;
+
+        gap: 18px;
+
+        padding: 22px 20px;
+    }
+
+    .checkout-title {
+        order: 3;
+    }
+
+    .checkout-logo {
+        order: 1;
+    }
+
+    .back-to-store {
+        order: 2;
+    }
+
+
+    /* Checkout Main Container */
+    .checkout-container {
+        padding: 0 15px;
+
+        margin: 25px auto;
+
+        gap: 20px;
+    }
+
+
+    /* Checkout Sections */
+    .checkout-details,
+    .checkout-summary {
+        padding: 22px 18px;
+    }
+
+
+    /* Section Headings */
+    .checkout-details h2,
+    .checkout-summary h2 {
+        font-size: 19px;
+    }
+
+}
+
+
+
+
+/* =========================================
+   ORDER SUCCESS MODAL
+========================================= */
+
+.order-success-modal {
+    display: none;
+}
+.order-success-modal.show {
+    display: flex;
+}
+
+/* Pending order status */
+.order-status.pending {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+/* Processing order status */
+.order-status.processing {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+/* Shipped order status */
+.order-status.shipped {
+    background-color: #e2d9f3;
+    color: #563d7c;
+}
+
+/* Delivered order status */
+.order-status.delivered {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+
+/* Modal background overlay */
+.order-success-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(15, 23, 42, 0.65);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+
+/* Success modal content card */
+.order-success-content {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Success checkmark icon */
+.success-icon {
+    width: 70px;
+    height: 70px;
+    background-color: #dcfce7;
+    color: #16a34a;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 22px;
+}
+
+/* Lucide checkmark size */
+.success-icon svg {
+    width: 35px;
+    height: 35px;
+    stroke-width: 3;
+}
+
+
+/* Success modal heading */
+.order-success-content h2 {
+    font-size: 24px;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+/* Success modal description */
+.order-success-content > p {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+
+/* Order number container */
+.success-order-number {
+    margin-top: 20px;
+    padding: 14px;
+    background-color: #f1f5f9;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #475569;
+}
+
+/* Actual order number */
+.success-order-number span {
+    display: block;
+    margin-top: 6px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+
+/* Continue shopping button */
+#continueShoppingButton {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+#continueShoppingButton:hover {
+    background-color: #1d4ed8;
+}
+
+/* =========================================
+   ORDER DETAILS MODAL
+========================================= */
+
+/* Modal background overlay */
+.order-details-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Show modal when active */
+.order-details-modal.show {
+    display: flex;
+}
+
+/* Modal content box */
+.order-details-content {
+    background-color: white;
+    width: 100%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Modal heading */
+.order-details-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Modal title */
+.order-details-heading h2 {
+    margin: 0;
+    color: #1e293b;
+}
+
+/* Close button */
+#closeOrderDetails {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #64748b;
+}
+
+/* Individual product card */
+.order-product-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+/* Product image */
+.order-product-item img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+/* Product information */
+.order-product-info {
+    flex: 1;
+}
+
+/* Product name */
+.order-product-info h4 {
+    margin: 0 0 8px;
+    color: #1e293b;
+    font-size: 16px;
+}
+
+/* Product details */
+.order-product-info p {
+    margin: 5px 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   ORDER DETAILS - CUSTOMER & PAYMENT INFO
+========================================= */
+
+/* Customer and payment information sections */
+.order-customer-info,
+.order-payment-info {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+/* Section headings */
+.order-customer-info h3,
+.order-payment-info h3 {
+    color: #1e293b;
+    font-size: 17px;
+    margin: 0 0 15px;
+}
+
+/* Information paragraphs */
+.order-customer-info p,
+.order-payment-info p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+/* Highlight information labels */
+.order-customer-info strong,
+.order-payment-info strong {
+    color: #334155;
+}
+
+
+/* Order status management section */
+.order-status-management {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+/* Order status heading */
+.order-status-management h3 {
+    color: #1e293b;
+    font-size: 17px;
+    margin: 0 0 15px;
+}
+
+/* Order status dropdown */
+#orderStatusSelect {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: white;
+    color: #334155;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+}
+
+/* Dropdown focus effect */
+#orderStatusSelect:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+
+/* =========================================
+   ORDER DETAILS - ORDER SUMMARY
+========================================= */
+
+/* Order summary section */
+.order-details-summary {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Summary heading */
+.order-details-summary h3 {
+    color: #1e293b;
+    font-size: 18px;
+    margin: 0 0 18px;
+}
+
+/* Summary rows */
+.order-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    color: #64748b;
+    font-size: 14px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Final total row */
+.order-summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    padding-top: 15px;
+    color: #1e293b;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   NEXORA TECH - ALL ORDERS PAGE
+========================================= */
+
+/* Main page container */
+.orders-page {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 35px;
+}
+
+/* Page heading */
+.orders-page-header {
+    margin-bottom: 30px;
+}
+
+.orders-page-header h1 {
+    color: #1e293b;
+    font-size: 30px;
+    margin: 0 0 8px;
+}
+
+.orders-page-header p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* Orders grid */
+.all-orders-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Individual order card */
+.all-order-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: white;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Card hover effect */
+.all-order-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Order number */
+.all-order-card h3 {
+    color: #1e293b;
+    font-size: 17px;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Customer and date information */
+.all-order-card p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Order total */
+.all-order-card strong {
+    color: #2563eb;
+    font-size: 18px;
+}
+
+/* Status badge */
+.all-order-card .order-status {
+    align-self: flex-start;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    .orders-page {
+        padding: 20px;
+    }
+
+    .all-orders-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Delete Order Button */
+.delete-order-button {
+    padding: 9px 16px;
+    background-color: #fee2e2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Delete Button Hover Effect */
+.delete-order-button:hover {
+    background-color: #dc2626;
+    color: white;
+}
+
+
+/* ================= BACK TO HOME LINK ================= */
+
+.back-home-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.back-home-link:hover {
+    color: #1d4ed8;
+    transform: translateX(-4px);
+}
+
+/* =========================================
+   EDIT ORDER MODAL
+========================================= */
+
+
+/* Modal background overlay */
+.edit-order-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Show modal */
+.edit-order-modal.show {
+    display: flex;
+}
+
+/* Modal content */
+.edit-order-content {
+    background-color: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+/* Modal heading */
+.edit-order-heading h2 {
+    margin: 0 0 25px;
+    color: #1e293b;
+    font-size: 22px;
+}
+
+/* Form layout */
+#editOrderForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Form labels */
+#editOrderForm label {
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Form inputs */
+#editOrderForm input,
+#editOrderForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dbe2ea;
+    border-radius: 7px;
+    font-size: 14px;
+    box-sizing: border-box;
+    margin-bottom: 12px;
+}
+
+/* Input focus */
+#editOrderForm input:focus,
+#editOrderForm textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Form buttons */
+.edit-order-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+/* Save button */
+.save-edit-button {
+    flex: 1;
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Cancel button */
+.cancel-edit-button {
+    flex: 1;
+    padding: 12px;
+    background-color: #e2e8f0;
+    color: #334155;
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* =========================================
+   EDIT ORDER BUTTON
+========================================= */
+
+.edit-order-button {
+    padding: 9px 14px;
+    background-color: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.edit-order-button:hover {
+    background-color: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+
+/* 
+===========================================
+        Statistics responsive design 
+===========================================
+*/
+
+/* Tablets */
+@media (max-width: 1000px) {
+    .statistics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 600px) {
+    .statistics-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ================= PRODUCTS PAGE SEARCH ================= */
+
+.products-search {
+    display: flex;
+    align-items: center;
+    max-width: 500px;
+    margin: 30px auto 0;
+    background-color: #ffffff;
+    border: 1px solid #dbeafe;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Search input */
+.products-search input {
+    flex: 1;
+    padding: 14px 16px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    font-family: 'Inter', sans-serif;
+    color: #172554;
+}
+
+/* Search button */
+.products-search button {
+    padding: 14px 20px;
+    border: none;
+    background-color: #2563eb;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+/* Search button hover effect */
+.products-search button:hover {
+    background-color: #1d4ed8;
+}
+
+.products-intro {
+    text-align: center;
+}
+
+/* No products found message */
+#noProductsMessage {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #64748b;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 40px 20px;
+}
+
+/* =================================
+       PRODUCT CATEGORY BUTTONS 
+ ===================================== */
+
+.product-categories {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* Category buttons */
+.category-button {
+    padding: 10px 20px;
+    border: 1px solid #dbeafe;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #172554;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.category-button:hover {
+    background-color: #eff6ff;
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+/* Currently selected category */
+.category-button.active {
+    background-color: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}

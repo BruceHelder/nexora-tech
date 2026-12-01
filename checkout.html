@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nexora Tech | Checkout</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- Lucide Icons CDN -->
+     <script src="https://unpkg.com/lucide@latest"></script>
+
+
+</head>
+
+<body>
+
+    
+<!-- ================= CHECKOUT HEADER ================= -->
+       <header class="checkout-header">
+
+        <div class="checkout-logo">
+            <img src="images/logo.png" alt="Nexora Tech Logo">
+        </div>
+
+         <div class="checkout-title">
+               <h2>Secure Checkout</h2>
+                <p>Complete your purchase</p>
+          </div>
+
+           <a href="index.html" class="back-to-store">
+        ← Back to Store
+             </a>
+
+       </header>
+
+
+
+<!-- ================= CHECKOUT MAIN CONTENT ================= -->
+<main class="checkout-container">
+
+    <!-- Left Section: Customer Information -->
+    <section class="checkout-details">
+
+        <h2>Customer Information</h2>
+
+
+<form id="checkoutForm">
+
+    <!-- Customer Full Name -->
+    <div class="form-group">
+        <label for="customerName">Full Name</label>
+        <input
+            type="text"
+            id="customerName"
+            placeholder="Enter your full name"
+            required
+        >
+    </div>
+
+    <!-- Customer Email -->
+    <div class="form-group">
+        <label for="customerEmail">Email Address</label>
+        <input
+            type="email"
+            id="customerEmail"
+            placeholder="Enter your email"
+            required
+        >
+    </div>
+
+    <!-- Customer Phone -->
+    <div class="form-group">
+        <label for="customerPhone">Phone Number</label>
+        <input
+            type="tel"
+            id="customerPhone"
+            placeholder="Enter your phone number"
+            required
+        >
+    </div>
+
+    <!-- Delivery Address -->
+    <div class="form-group">
+        <label for="customerAddress">Delivery Address</label>
+        <textarea
+            id="customerAddress"
+            placeholder="Enter your delivery address"
+            rows="4"
+            required
+        ></textarea>
+    </div>
+
+
+
+<!-- ================= PAYMENT METHOD ================= -->
+<div class="payment-section">
+
+    <h2>Payment Method</h2>
+
+    <div class="payment-option">
+
+        <label>
+            <input
+                type="radio"
+                name="paymentMethod"
+                value="card"
+                required
+            >
+            Credit / Debit Card
+        </label>
+
+    </div>
+
+    <div class="payment-option">
+
+        <label>
+            <input
+                type="radio"
+                name="paymentMethod"
+                value="cash"
+            >
+            Cash on Delivery
+        </label>
+
+    </div>
+
+    <div class="payment-option">
+
+        <label>
+            <input
+                type="radio"
+                name="paymentMethod"
+                value="mobile"
+            >
+            Mobile Payment
+        </label>
+
+    </div>
+
+</div>
+
+<!-- Place Order Button -->
+<button type="submit" class="place-order-button">
+    Place Order
+</button>
+
+
+</form>
+
+
+    </section>
+
+
+    <!-- Right Section: Order Summary -->
+    <aside class="checkout-summary">
+
+        <h2>Order Summary</h2>
+
+        <!-- Products will be displayed here using JavaScript -->
+<div id="checkoutItems">
+
+</div>
+
+<!-- Order Price Details -->
+<div class="checkout-price-details">
+
+    <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="checkoutSubtotal">$0.00</span>
+    </div>
+
+    <div class="summary-row">
+        <span>Shipping</span>
+        <span id="checkoutShipping">$10.00</span>
+    </div>
+
+    <div class="summary-row total-row">
+        <span>Total</span>
+        <span id="checkoutTotal">$0.00</span>
+    </div>
+
+</div>
+
+    </aside>
+
+</main>
+
+
+<!-- ================= ORDER SUCCESS MODAL ================= -->
+<div class="order-success-modal" id="orderSuccessModal">
+
+    <div class="order-success-content">
+
+        <div class="success-icon">
+            <i data-lucide="check"></i>
+        </div>
+
+        <h2>Order Placed Successfully!</h2>
+
+        <p>Thank you for shopping with Nexora Tech.</p>
+
+        <p class="success-order-number">
+            Order Number:
+            <span id="successOrderNumber"></span>
+        </p>
+
+        <button type="button" id="continueShoppingButton">
+            Continue Shopping
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+    lucide.createIcons();
+</script>
+
+<!-- Checkout JavaScript -->
+<script src="checkout.js"></script>
+
+</body>
+
+</html>
