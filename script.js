@@ -54,54 +54,7 @@ heroShopNow.addEventListener("click", function() {
     window.location.href = "products.html";
 });
 
-// Update all Dashboard Statistics
-function updateDashboardStatistics() {
 
-// Get saved orders from localStorage
-let dashboardOrders = JSON.parse(localStorage.getItem("nexoraOrders")) || [];
-
-// Count the total number of orders
-const totalOrders = dashboardOrders.length;
-
-// Display the total orders on the dashboard
-totalOrdersElement.textContent = totalOrders;
-
-// Calculate the total revenue from all orders
-const totalRevenue = dashboardOrders.reduce(function(total, order) {
-
-    return total + order.total;
-
-}, 0);
-
-// Display total revenue on the dashboard
-totalRevenueElement.textContent = "$" + totalRevenue.toFixed(2);
-
-// Count the total products in the store
-const totalProducts = productCards.length;
-
-// Display total products on the dashboard
-totalProductsElement.textContent = totalProducts;
-
-// Create an empty Set for unique customers
-const uniqueCustomers = new Set();
-
-// Loop through all saved orders
-dashboardOrders.forEach(function(order) {
-
-// Add the customer name to the Set
-    uniqueCustomers.add(order.customerName);
-
-});
-
-// Count the unique customers
-const totalCustomers = uniqueCustomers.size;
-
-// Display total customers on the dashboard
-totalCustomersElement.textContent = totalCustomers;
-
-}
-
-updateDashboardStatistics();
 
 // Function to search products
 function searchProducts() {
@@ -541,8 +494,7 @@ order.status = newStatus;
 // Save updated orders to Local Storage
 localStorage.setItem("nexoraOrders", JSON.stringify(savedOrders));
 
-// Refresh Dashboard Statistics
-updateDashboardStatistics();
+
 
 // Refresh Recent Orders with the updated status
 displayRecentOrders();
@@ -563,17 +515,4 @@ orderStatusSelect.addEventListener("change", function() {
 
 displayRecentOrders();
 
-// Listen for changes to Local Storage
-window.addEventListener("storage", function(event) {
 
-    console.log("Storage event detected:", event.key);
-
-    // Check if the orders data has changed
-    if (event.key === "nexoraOrders") {
-
-        // Refresh Dashboard Statistics
-        updateDashboardStatistics();
-
-    }
-
-});
