@@ -2,6 +2,8 @@
 
 ### A Modern E-commerce Storefront
 
+![Nexora Tech Preview](screenshots/nexora-preview.png)
+
 Nexora Tech is a responsive e-commerce storefront built with HTML, CSS, and JavaScript. It provides users with a simple shopping experience, from browsing products to completing checkout.
 
 ## 🌐 Live Demo
